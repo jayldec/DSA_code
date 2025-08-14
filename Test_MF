@@ -1,0 +1,74 @@
+"""
+input: abcxaby
+order: bca
+
+output: bbcaaxy
+"""
+def createOrdering(input,order):
+    d={}
+    res=''
+    for i in input:
+        if d[i]:
+            d[i]+=1
+        else:
+            d[i]=1
+
+    # d={'a':2,'b':2,'c':1}
+    for j in order:
+        temp_char=j*d[j]
+        res=res+temp_char
+    l_order=list(order)
+    if len(l_order)==len(d.keys()):
+        return res
+    else:
+        for i in d.keys:
+            if i not in l_order:
+                res=res+i*d[i]
+        return res
+
+
+
+
+"""
+Input:
+      6
+     / \
+    3   4
+   /   / \
+  5   1   0
+   \     /
+    2   8
+   / \
+  9   7
+
+Output:
+5 9, 3 2, 6 1 7, 4 8, 0
+"""
+
+6,3,4,5,1,0,2,8,9,7
+0,-1,1,-2,0,2,-1,
+import queue
+def getDfs(root):
+    res_list=[]
+    cur_left=0
+    cur_right=0
+    stack=queue[root]
+    while stack:
+        value=stack.pop(-1)
+        res_list.append(value)
+        if root.left:
+            stack.append(root.left)
+            cur_left=cur_left-1
+            res_list.appned((root.left,cur_left))
+        if root.right:
+            stack.append(root.right)
+
+res_dict={6:0,3:-1}
+
+sort -2,-1,0,
+
+
+
+
+
+
